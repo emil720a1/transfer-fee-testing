@@ -42,14 +42,5 @@ Maven writes the detailed Surefire test report to `target/surefire-reports/`.
 
 ## Project layout
 
-```text
 - `src/main/java/org/example/Transfer.java`
 - `src/test/java/org/example/TransferTest.java`
-- `ПЗ_8_Бондаренко.pdf`
-```
-
-## Report
-
-The report for Practical Work No. 8 is available here: [Practical Work 8 Report](ПЗ_8_Бондаренко.pdf).
-
-The current report documents the implemented fee rule and its three tests. Parameterized boundary tests and the Mockito-based transfer service remain outside the current implementation scope.
